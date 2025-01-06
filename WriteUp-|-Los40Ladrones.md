@@ -1,4 +1,5 @@
 ![image](https://github.com/user-attachments/assets/550d1ec1-7ee3-4af5-a708-a3ef185309ac)
+
 We start deploying the machine:
  
 ![image](https://github.com/user-attachments/assets/4c7e93dc-648f-468d-917f-73a2c1e6d6d8)
